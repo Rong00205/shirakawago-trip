@@ -68,7 +68,7 @@ footer{background:var(--c);color:#ffffffb3;text-align:center;padding:2.5rem 1rem
     });
     const alts = (d.alts || []).filter(x => x.title || x.place);
     if (alts.length || share) h += '<div class="alts-h">沿途景點（視時間彈性停留）</div><div class="alts" data-day="' + esc(d.id) + '">' + alts.map(altCard).join('') + '</div>';
-    if (share) h += '<details class="sug"><summary>＋ 我要推薦景點</summary><form data-day="' + esc(d.id) + '"><input name="title" placeholder="景點名稱（必填）" required maxlength="100"><input name="place" placeholder="地址" maxlength="200"><input name="by" placeholder="你的名字" maxlength="30"><button>送出</button><div class="date" role="status"></div></form></details>';
+    if (share) h += '<details class="sug"><summary>＋ 我要推薦景點</summary><form data-day="' + esc(d.id) + '"><input name="title" placeholder="景點名稱（必填）" required maxlength="100"><input name="place" placeholder="地址" maxlength="200"><input name="by" placeholder="網址" maxlength="30"><button>送出</button><div class="date" role="status"></div></form></details>';
     h += '</section>';
   });
   document.getElementById('app').innerHTML = h + '</div><footer>地點搜尋 © OpenStreetMap contributors</footer>';
