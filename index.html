@@ -48,7 +48,7 @@ footer{background:var(--c);color:#ffffffb3;text-align:center;padding:2.5rem 1rem
       (url(x.link) ? a(x.link, esc(String(x.linkText || '').trim() || '相關連結')) : '');
     return h ? '<div class="links">' + h + '</div>' : ''; };
   const altCard = x => '<div class="alt"><b>' + ms('sell') + ' ' + esc(x.title || (isCoord(x.place) ? '景點' : x.place)) + '</b>' + (x.place && !isCoord(x.place) ? '<div>' + esc(x.place) + '</div>' : '') +
-    (x.by ? '<div>推薦人：' + esc(x.by) + '</div>' : '') + links(x) + '</div>';
+    (x.by ? '<div>參考網頁：' + esc(x.by) + '</div>' : '') + links(x) + '</div>';
   const dayWeather = d => {
     const p = d.items.find(x => x.lat != null && x.lng != null);
     const href = url(d.weather) || (p ? 'https://www.yr.no/en/forecast/daily-table/' + Number(p.lat) + ',' + Number(p.lng) : d.title ? 'https://www.google.com/search?q=' + encodeURIComponent(d.title + ' 天氣預報') : '');
